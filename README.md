@@ -226,3 +226,8 @@ Web version: https://phantomvps.com/blog/self-hosting-email-what-it-really-takes
 ---
 
 Text licensed under [CC BY 4.0](LICENSE). More guides: [phantomvps.com/blog](https://phantomvps.com/blog?ref=github) and [phantomvps.github.io](https://phantomvps.github.io/).
+
+## Docs and mirrors
+
+- Docs: [Reverse DNS docs](https://phantomvps.com/docs/reverse-dns?ref=github)
+- Primary repository: [GitHub](https://github.com/phantomvps/email-dns-records). Read-only mirror: [GitLab](https://gitlab.com/phantomvps/email-dns-records), synced daily. Please open issues and pull requests on GitHub.
