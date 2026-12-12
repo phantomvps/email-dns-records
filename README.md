@@ -222,3 +222,7 @@ Sending servers normally queue and retry for a limited time, then return an erro
 It saves setup work and usually configures the parts together. You still own updates, backups, reputation and troubleshooting.
 
 Web version: https://phantomvps.com/blog/self-hosting-email-what-it-really-takes?ref=github
+
+---
+
+Text licensed under [CC BY 4.0](LICENSE). More guides: [phantomvps.com/blog](https://phantomvps.com/blog?ref=github) and [phantomvps.github.io](https://phantomvps.github.io/).
